@@ -1,0 +1,21 @@
+index:
+  name: chunk_index
+  prefix: "ditstek_chunk:"
+  storage_type: json
+
+fields:
+  - name: chunk_text
+    type: text
+  - name: url
+    type: tag
+  - name: title
+    type: text
+  - name: chunk_index
+    type: tag
+  - name: embedding
+    type: vector
+    attrs:
+      algorithm: flat
+      distance_metric: cosine
+      dtype: float32
+      dims: 768
